@@ -1,0 +1,8 @@
+# Database
+The database has a field for employee objects called "Active" if "active=1" then the getAllEmployees function will return the employee to render in the app otherwise that employee exists in the database but is "invisible" to the app.
+
+# Models control
+db_controller.js - helper.js - /children.
+
+# Change data in the database
+Just directly change the value of array[element].
