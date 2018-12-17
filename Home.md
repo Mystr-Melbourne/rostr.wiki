@@ -5,4 +5,5 @@ The database has a field for employee objects called "Active" if "active=1" then
 db_controller.js - helper.js - /children.
 
 # Change data in the database
-Just directly change the value of array[element].
+Use helper class to pass information into reactjs state.
+Just directly change the value of reactjs state[element].
