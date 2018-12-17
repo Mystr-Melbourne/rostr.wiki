@@ -7,4 +7,4 @@ db_controller.js - helper.js - /children.
 # Change data in the database
 Use helper class to pass information into reactjs state.
 Just directly change the value of reactjs state[element].
-And then call helper.update() function to update from state.
+And then call `helper.update()` type of function to update from state.
