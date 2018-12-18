@@ -1,6 +1,12 @@
 # Database
 The database has a field for employee objects called "Active" if "active=1" then the getAllEmployees function will return the employee to render in the app otherwise that employee exists in the database but is "invisible" to the app.
 
+### employeeSchedule.js
+`accept:`
+> 0 : Not Accepted
+> 1 : Accepted
+> 2 : Declined
+
 # Models control
 db_controller.js - helper.js - /children.
 
@@ -8,3 +14,4 @@ db_controller.js - helper.js - /children.
 Use helper class to pass information into reactjs state.
 Just directly change the value of reactjs state[element].
 And then call `helper.update()` type of function to update from state.
+
