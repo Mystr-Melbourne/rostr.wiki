@@ -3,9 +3,9 @@ The database has a field for employee objects called "Active" if "active=1" then
 
 ### employeeSchedule.js
 `accept:`
-> 0 : Not Accepted
-> 1 : Accepted
-> 2 : Declined
+> 0 : Not Accepted <br />
+> 1 : Accepted <br />
+> 2 : Declined <br />
 
 # Models control
 db_controller.js - helper.js - /children.
