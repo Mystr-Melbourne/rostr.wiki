@@ -1,6 +1,7 @@
 Before you submit your pull request update dev_branch
 
 `git checkout dev_branch`
+
 `git pull`
 
 then go back to your branch
